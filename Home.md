@@ -3,9 +3,12 @@ Welcome to the trafficControl wiki!
 Objective is to Create a Lab to Test TC library : 
 
 docker-compose.yaml creates following containers : 
-TC-ingress-monitor     - Traffic arriving at the source-side network interface
-TC-source              - Generates traffic.
-TC-egress-monitor      - Traffic arriving at the sink-side network interface
-TC-sink                - Receives the forwarded traffic.
-TC-UPF                 - Receives Traffic from TC-Source, applies Linux TC policies and forward traffic.
-
+<div>
+<table>
+<tr><td>TC-ingress-monitor</td>     <td>Traffic arriving at the source-side network interface</td></tr>
+<tr><td>TC-source</td>     <td>Generates traffic.</td></tr>
+<tr><td>TC-egress-monitor</td>     <td>Traffic arriving at the sink-side network interface</td></tr>
+<tr><td>TC-sink</td>     <td>Receives the forwarded traffic.</td></tr>
+<tr><td>TC-UPF</td>     <td>Receives Traffic from TC-Source, applies Linux TC policies and forward traffic.</td></tr>
+</table>
+</div>
